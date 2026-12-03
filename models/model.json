@@ -1,1 +1,119 @@
-
+{
+  "manifest_version": 1,
+  "app_id": "odialer_ai_core",
+  "last_updated": "2026-12-03T00:00:00Z",
+  "min_aicore_version_code": 1,
+  "max_aicore_version_code": 999999,
+  "signature": {
+    "algorithm": "ed25519",
+    "key_id": "",
+    "value": ""
+  },
+  "models": [
+    {
+      "id": "voice_detection",
+      "display_name": "Voice Detection",
+      "description": "Required for detecting when someone is speaking during calls.",
+      "version": "1.0.0",
+      "delivery_mode": "ota_archive",
+      "download_url": "",
+      "size_bytes": 0,
+      "sha256": "",
+      "install_dir": "voice_detection",
+      "archive_format": "raw",
+      "expected_files": [
+        "silero_vad.onnx"
+      ],
+      "runtime": {
+        "engine": "sherpa_onnx_silero_vad",
+        "min_android_api": 24,
+        "supported_abis": [
+          "arm64-v8a",
+          "armeabi-v7a"
+        ]
+      },
+      "required": true,
+      "dependencies": []
+    },
+    {
+      "id": "speech_transcription",
+      "display_name": "Live Call Transcription",
+      "description": "Required for real-time on-device speech-to-text captions.",
+      "version": "1.0.0",
+      "delivery_mode": "ota_archive",
+      "download_url": "",
+      "size_bytes": 0,
+      "sha256": "",
+      "install_dir": "speech_transcription",
+      "archive_format": "zip",
+      "expected_files": [
+        "model.int8.onnx",
+        "tokens.txt"
+      ],
+      "runtime": {
+        "engine": "sherpa_onnx_sensevoice",
+        "min_android_api": 24,
+        "supported_abis": [
+          "arm64-v8a",
+          "armeabi-v7a"
+        ]
+      },
+      "required": true,
+      "dependencies": [
+        "voice_detection"
+      ]
+    },
+    {
+      "id": "call_summary",
+      "display_name": "AI Call Summary",
+      "description": "Required for generating automatic on-device call summaries.",
+      "version": "1.0.0",
+      "delivery_mode": "ota_archive",
+      "download_url": "",
+      "size_bytes": 0,
+      "sha256": "",
+      "install_dir": "call_summary",
+      "archive_format": "raw",
+      "expected_files": [
+        "model.gguf"
+      ],
+      "runtime": {
+        "engine": "llama_cpp_qwen",
+        "min_android_api": 26,
+        "supported_abis": [
+          "arm64-v8a"
+        ]
+      },
+      "required": true,
+      "dependencies": [
+        "speech_transcription"
+      ]
+    },
+    {
+      "id": "translation",
+      "display_name": "Live Translation",
+      "description": "Optional on-device translation into selected languages via individual language packs.",
+      "version": "1.0.0",
+      "delivery_mode": "mlkit_on_device",
+      "download_url": "",
+      "size_bytes": 0,
+      "sha256": "",
+      "install_dir": "translation",
+      "archive_format": "none",
+      "expected_files": [],
+      "runtime": {
+        "engine": "mlkit_on_device_translation",
+        "min_android_api": 24,
+        "supported_abis": [
+          "arm64-v8a",
+          "armeabi-v7a",
+          "x86_64"
+        ]
+      },
+      "required": false,
+      "dependencies": [
+        "speech_transcription"
+      ]
+    }
+  ]
+}
