@@ -1,7 +1,7 @@
 {
   "manifest_version": 1,
   "app_id": "odialer_ai_core",
-  "last_updated": "2026-12-03T00:00:00Z",
+  "last_updated": "2026-12-05T00:00:00Z",
   "min_aicore_version_code": 1,
   "max_aicore_version_code": 999999,
   "signature": {
@@ -39,13 +39,13 @@
       "id": "speech_transcription",
       "display_name": "Live Call Transcription",
       "description": "Required for real-time on-device speech-to-text captions.",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "delivery_mode": "ota_archive",
-      "download_url": "https://huggingface.co/nocmt/SenseVoiceSmall-INT8-ONNX/resolve/main/model.int8.onnx",
-      "size_bytes": 239233841,
-      "sha256": "c71f0ce00bec95b07744e116345e33d8cbbe08cef896382cf907bf4b51a2cd51",
+      "download_url": "https://github.com/Bedwarspro10/C-os17-dialer-ota-update/releases/download/v1.0.1/zyren-sensevoice-int8.zip",
+      "size_bytes": 164938441,
+      "sha256": "ce515bd157e15f97181cf198c2964f0c05be81776a5ee452251e8567148c14be",
       "install_dir": "speech_transcription",
-      "archive_format": "raw",
+      "archive_format": "zip",
       "expected_files": [
         "model.int8.onnx",
         "tokens.txt"
@@ -61,14 +61,6 @@
       "required": true,
       "dependencies": [
         "voice_detection"
-      ],
-      "additional_files": [
-        {
-          "file_name": "tokens.txt",
-          "download_url": "https://huggingface.co/nocmt/SenseVoiceSmall-INT8-ONNX/resolve/main/tokens.txt",
-          "size_bytes": 315894,
-          "sha256": "f449eb28dc567533d7fa59be34e2abca8784f771850c78a47fb731a31429a1dc"
-        }
       ]
     },
     {
