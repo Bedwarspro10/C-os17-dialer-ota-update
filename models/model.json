@@ -59,7 +59,9 @@
         ]
       },
       "required": true,
-      "dependencies": [],
+      "dependencies": [
+        "voice_detection"
+      ],
       "additional_files": [
         {
           "file_name": "tokens.txt",
