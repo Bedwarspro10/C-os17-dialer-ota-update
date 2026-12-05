@@ -5,7 +5,7 @@
     "company": "RecreateTM",
     "tagline": "Reimagining the Digital Experience",
     "packageName": "com.oplus.dialer",
-    "latestVersionCode": 29,
+    "latestVersionCode": 40,
     "latestVersionName": "8.6.3",
     "minimumSupportedVersion": 1,
     "category": "Communication",
@@ -31,7 +31,7 @@
   },
   "release": {
     "versionName": "8.6.3",
-    "versionCode": 29,
+    "versionCode": 40,
     "releaseName": "ODialer 8.6.3 Beta",
     "channel": "beta",
     "status": "published",
