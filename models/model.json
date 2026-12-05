@@ -14,11 +14,11 @@
       "id": "voice_detection",
       "display_name": "Voice Detection",
       "description": "Required for detecting when someone is speaking during calls.",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "delivery_mode": "ota_archive",
-      "download_url": "",
-      "size_bytes": 0,
-      "sha256": "",
+      "download_url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/silero_vad.onnx",
+      "size_bytes": 643854,
+      "sha256": "9e2449e1087496d8d4caba907f23e0bd3f78d91fa552479bb9c23ac09cbb1fd6",
       "install_dir": "voice_detection",
       "archive_format": "raw",
       "expected_files": [
@@ -39,13 +39,13 @@
       "id": "speech_transcription",
       "display_name": "Live Call Transcription",
       "description": "Required for real-time on-device speech-to-text captions.",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "delivery_mode": "ota_archive",
-      "download_url": "",
-      "size_bytes": 0,
-      "sha256": "",
+      "download_url": "https://huggingface.co/nocmt/SenseVoiceSmall-INT8-ONNX/resolve/main/model.int8.onnx",
+      "size_bytes": 239233841,
+      "sha256": "c71f0ce00bec95b07744e116345e33d8cbbe08cef896382cf907bf4b51a2cd51",
       "install_dir": "speech_transcription",
-      "archive_format": "zip",
+      "archive_format": "raw",
       "expected_files": [
         "model.int8.onnx",
         "tokens.txt"
@@ -59,8 +59,14 @@
         ]
       },
       "required": true,
-      "dependencies": [
-        "voice_detection"
+      "dependencies": [],
+      "additional_files": [
+        {
+          "file_name": "tokens.txt",
+          "download_url": "https://huggingface.co/nocmt/SenseVoiceSmall-INT8-ONNX/resolve/main/tokens.txt",
+          "size_bytes": 315894,
+          "sha256": "f449eb28dc567533d7fa59be34e2abca8784f771850c78a47fb731a31429a1dc"
+        }
       ]
     },
     {
