@@ -1,4 +1,3 @@
-
 {
   "schemaVersion": 1,
   "app": {
@@ -7,23 +6,21 @@
     "tagline": "Reimagining the Digital Experience",
     "packageName": "com.oplus.dialer",
     "latestVersionCode": 29,
-    "latestVersionName": "5.0.8",
+    "latestVersionName": "8.6.3",
     "minimumSupportedVersion": 1,
     "category": "Communication",
     "platform": "Android",
     "architecture": "Native Android Application",
-    "description": "ODialer brings the ColorOS 17 Dialer experience to Android with a redesigned interface, refined animations, and smooth interactions."
+    "description": "ODialer 8.6.3 Beta brings a refreshed ColorOS 17-inspired dialer experience, optimized animations, updated settings, and ZYREN AI features."
   },
   "update": {
     "available": true,
     "mandatory": false,
-    "title": "ODialer 5.0.8",
-    "description": 
-"ODialer 5.0.8 introduces a refreshed application identity featuring the new ODialer logo from ColorOS 17.\n\nThe interface now incorporates icons from ColorOS 17, creating a more consistent and familiar visual experience throughout the application.\n\nThis release also introduces a new startup animation that welcomes users when opening the app, making the launch experience more dynamic and polished.\n\nAlongside these changes, new global animations, smoother transitions, and refined interface details bring a more cohesive feel to the dialer.\n\nEvery detail has been carefully refined to deliver a more polished experience.\n\nReimagining the Digital Experience with RecreateTM."
-    ,
-    "apkUrl": "https://raw.githubusercontent.com/Bedwarspro10/C-os17-dialer-ota-update/main/releases/ODialer-v5.0.8.apk",
-    "apkSize": 83984806,
-    "sha256": "cb9e9a58e3ccd66bdc79360e1423cdee34781ee6b57a9cf2cf76eeb37400e887"
+    "title": "ODialer 8.6.3 Beta",
+    "description": "ODialer 8.6.3 Beta brings a refreshed ColorOS 17-inspired experience with new visuals, animations, calling features, and ZYREN AI integration.\n\nWhat's new:\n• Glass effects on the three buttons on the Contact Info page\n• Fixed video calling\n• New search button animation\n• New ZYREN AI Core\n• New AI Call Assistant\n• Refreshed Settings page UI\n• New call recording experience based on One Dialer\n• Optimized app updates, animations, and real-time performance\n• A closer look and feel to ColorOS 17\n• Spam Detection\n• AI Call Summary\n• AI Translation\n• AI Call Screening",
+    "apkUrl": "https://github.com/Bedwarspro10/C-os17-dialer-ota-update/releases/download/v5.0.8/ODialer-v8.6.3.apk",
+    "apkSize": 95746002,
+    "sha256": "388a421e6a8c0a1b2a558307806ec957dd9631f4f63f9529b22f29fb306fe8e7"
   },
   "security": {
     "securityUpdateAvailable": false,
@@ -33,28 +30,28 @@
     "securityChangelogUrl": "security/changelog.json"
   },
   "release": {
-    "versionName": "5.0.8",
+    "versionName": "8.6.3",
     "versionCode": 29,
-    "releaseName": "ODialer 5.0.8",
-    "channel": "stable",
+    "releaseName": "ODialer 8.6.3 Beta",
+    "channel": "beta",
     "status": "published",
     "mandatory": false,
     "enabled": true,
-    "releaseDate": "2026-11-26"
+    "releaseDate": "2026-12-05"
   },
   "distribution": {
     "type": "Direct APK Distribution",
     "format": "APK",
-    "fileName": "ODialer-v5.0.8.apk",
-    "downloadPath": "https://raw.githubusercontent.com/Bedwarspro10/C-os17-dialer-ota-update/main/releases/ODialer-v5.0.8.apk",
+    "fileName": "ODialer-v8.6.3.apk",
+    "downloadPath": "https://github.com/Bedwarspro10/C-os17-dialer-ota-update/releases/download/v5.0.8/ODialer-v8.6.3.apk",
     "downloadProtocol": "HTTPS",
-    "fileSizeBytes": 83984806,
-    "fileSizeFormatted": "83.98 MB"
+    "fileSizeBytes": 95746002,
+    "fileSizeFormatted": "95.75 MB"
   },
   "integrity": {
     "enabled": true,
     "algorithm": "SHA-256",
-    "apkChecksum": "cb9e9a58e3ccd66bdc79360e1423cdee34781ee6b57a9cf2cf76eeb37400e887",
+    "apkChecksum": "388a421e6a8c0a1b2a558307806ec957dd9631f4f63f9529b22f29fb306fe8e7",
     "verificationRequired": true,
     "verifyBeforeInstallation": true,
     "rejectOnChecksumMismatch": true
