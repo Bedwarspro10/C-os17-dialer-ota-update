@@ -1,1 +1,25 @@
-
+{
+  "schemaVersion": 1,
+  "app": {
+    "name": "Messages",
+    "packageName": "com.aistudio.messages.nxovtw",
+    "latestVersionCode": 17801,
+    "latestVersionName": "17.80.1"
+  },
+  "update": {
+    "available": true,
+    "mandatory": false,
+    "title": "Messages 17.80.1",
+    "description": "What's new:\n• New Software update page\n• Smoother glass button animations\n• Bug fixes and improvements",
+    "apkUrl": "https://github.com/Bedwarspro10/C-os17-dialer-ota-update/releases/download/messages-17.80.1/Messages-17.80.1.apk",
+    "apkSize": 0,
+    "sha256": ""
+  },
+  "release": {
+    "versionName": "17.80.1",
+    "versionCode": 17801,
+    "releaseName": "Messages 17.80.1",
+    "channel": "beta",
+    "releaseDate": "2026-12-15"
+  }
+}
