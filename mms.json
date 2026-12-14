@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "app": {
     "name": "Messages",
-    "packageName": "com.aistudio.messages.nxovtw",
+    "packageName": "com.oppo.msg",
     "latestVersionCode": 17801,
     "latestVersionName": "17.80.1"
   },
