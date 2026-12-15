@@ -4,21 +4,21 @@
     "name": "Messages",
     "packageName": "com.oppo.msg",
     "latestVersionCode": 17900,
-    "latestVersionName": "17.80.1"
+    "latestVersionName": "17.90.0"
   },
   "update": {
     "available": true,
     "mandatory": false,
-    "title": "Messages 17.80.1",
+    "title": "Messages 17.90.0",
     "description": "What's new:\n• Ui Chnages and improvements\n• Smoother glass button animations\n• Bug fixes and improvements",
     "apkUrl": "https://github.com/Bedwarspro10/C-os17-dialer-ota-update/releases/download/17.80.1/17.80.1.apk",
-    "apkSize": 13742260,
-    "sha256": "a16602a4d69e5ee58bb63fdf20083721a9c71593ee434100e3f091dc3a263e74"
+    "apkSize": 13742264,
+    "sha256": "173ea839e12640a9847cae1269756823db36b21410e0789bd6f93defb6388141"
   },
   "release": {
-    "versionName": "17.80.1",
+    "versionName": "17.90.0",
     "versionCode": 17900,
-    "releaseName": "Messages 17.80.1",
+    "releaseName": "Messages 17.90.0",
     "channel": "beta",
     "releaseDate": "2026-12-15"
   }
