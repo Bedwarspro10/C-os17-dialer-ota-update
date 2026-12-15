@@ -1,9 +1,9 @@
 {
-  "schemaVersion": 20,
+  "schemaVersion": 17900,
   "app": {
     "name": "Messages",
     "packageName": "com.oppo.msg",
-    "latestVersionCode": 20,
+    "latestVersionCode": 17900,
     "latestVersionName": "17.80.1"
   },
   "update": {
@@ -17,7 +17,7 @@
   },
   "release": {
     "versionName": "17.80.1",
-    "versionCode": 20,
+    "versionCode": 17900,
     "releaseName": "Messages 17.80.1",
     "channel": "beta",
     "releaseDate": "2026-12-15"
